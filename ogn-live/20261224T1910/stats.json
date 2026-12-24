@@ -1,0 +1,40 @@
+{
+ "lines": 21990,
+ "aircraft_beacons": 17572,
+ "receiver_or_status": 4278,
+ "other": 94,
+ "aircraft": 78,
+ "hidden_stealth_or_notrack": 0,
+ "types": {
+  "9": 60,
+  "0": 11,
+  "3": 3,
+  "2": 2,
+  "14": 1,
+  "1": 1
+ },
+ "dstcalls": {
+  "OGADSB": 16243,
+  "OGFLR": 621,
+  "OGNSKY": 561,
+  "OGFLR7": 100,
+  "OGNTRK": 45,
+  "OGAPIK": 2
+ },
+ "interval_s": {
+  "n": 11601,
+  "p10": 1,
+  "median": 2,
+  "p90": 4,
+  "mean": 2.74
+ },
+ "latency_s": {
+  "n": 17570,
+  "p10": -0.07800006866455078,
+  "median": 0.5130000114440918,
+  "p90": 1.7660000324249268
+ },
+ "climb_field_ratio": 0.988,
+ "turn_field_ratio": 0.044,
+ "circling_aircraft": 0
+}
